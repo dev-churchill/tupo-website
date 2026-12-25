@@ -1,0 +1,23 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Arial,sans-serif; background:#fff5f7; color:#222; text-align:center; }
+header { padding:45px 20px; background:linear-gradient(#fff,#ffe0e8); }
+.badge { color:#e91e63; font-weight:bold; }
+h1 { font-size:52px; color:#e91e63; margin:10px 0; }
+header h2 { font-size:32px; }
+header p { margin:15px auto; color:#555; max-width:500px; }
+.hero { width:100%; max-width:500px; border-radius:24px; margin:15px 0 25px; box-shadow:0 15px 35px rgba(233,30,99,.25); }
+.btn, button { display:inline-block; background:linear-gradient(135deg,#e91e63,#ff6b6b); color:#fff; padding:15px 28px; border:none; border-radius:30px; text-decoration:none; font-weight:bold; font-size:16px; cursor:pointer; }
+section { padding:35px 20px; max-width:600px; margin:auto; }
+section h2 { margin-bottom:20px; }
+.tags span { display:inline-block; background:#fff; color:#e91e63; padding:10px 15px; border-radius:25px; margin:5px; font-weight:bold; box-shadow:0 3px 12px rgba(0,0,0,.08); }
+.profile, .card { background:#fff; border-radius:22px; overflow:hidden; padding-bottom:22px; margin:18px 0; box-shadow:0 8px 25px rgba(0,0,0,.08); }
+.profile img { width:100%; height:320px; object-fit:cover; }
+.profile h3, .card h3 { margin:16px 0 6px; }
+.profile p, .card p { color:#666; margin:7px 15px; }
+.locked { font-weight:bold; letter-spacing:2px; }
+.profile button { margin-top:12px; }
+.card { padding:25px 20px; }
+.vip { background:#111; color:#fff; border:2px solid #ffd700; }
+.vip p { color:#ddd; }
+.price { font-size:38px; font-weight:bold; color:#e91e63; }
+footer { background:#111; color:#aaa; padding:28px; }
